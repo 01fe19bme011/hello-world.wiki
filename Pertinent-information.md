@@ -1,3 +1,17 @@
+Need statement....
+Its so difficult to carve things made out of wax. Hence there is a necessary to make these works easy and fast,which can be done using our engineering skills and machines.So its necessary to invert such machines. 
+
+
+
+
+
+
+
+
+
+
+
+
 # Wax carving machine
 # Intruduction
 
@@ -27,3 +41,8 @@ Wood carving
 Hobo nickel
 Tree carving
 Arborglyph
+
+
+PROBLEM DEFINITION..
+
+
