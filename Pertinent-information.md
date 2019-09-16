@@ -67,8 +67,16 @@ DIY Programmed Motor
 
 
 Using a motor, some gears and a frame made out of any feasible material like wood and an arduino board, a machine is constructed which carves wax vertically and slowly. This is comparatively less advanced than the CNC Machine but is significantly cheaper and not meant only for industrial purpose.
+![wax carving in dia](https://i.ytimg.com/vi/DYyz6ryOPjY/hqdefault.jpg)
 
+PROTOTYPE_ X
 
+PROTOTYPE X
+An experiment gone right and one of the first mills ever made by NS CNC’s founder, this breakthrough marked the beginning of our journey towards the MIRA series. This 4-axis + mill embodied the precision and detail needed to make fine jewelry using a manually adjustable 5th axis. With this framework in hand, development on more complex machines could begin.
+
+ ![PROTOTYPE X](https://nscnc.com/wp-content/uploads/2017/02/11.jpg)
+
+![CNC WILLING MACHINE](https://i.ytimg.com/vi/wkPZzObS9WI/hqdefault.jpg)
 PROBLEM DEFINITION..
 
 
