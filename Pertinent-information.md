@@ -20,11 +20,11 @@ CARVING MACHINE
 Casting waxes:
 There are a wide variety of wax types used in the lost wax casting process. Generally, they fall into three main types, soft, hard and injection waxes. Injection waxes are made and intended to be used for injecting wax under pressure into rubber or other types of molds. They can be carved and worked otherwise, but they are not specifically designed for that use. Their properties more often target good injection properties: flow, low shrinkage, pot life etc. 
 Soft waxes are sometimes called sculpting waxes, and generally have a consistency resembling clay. Generally, the techniques used in working soft waxes are similar to those used with clay and involve the use of wooden or metal spatulas, direct moulding with the fingers and the like.
-Carving wax:
+# Carving wax:
 Carving wax is a smooth, non-brittle wax designed for carving and/or machining. Although the formulas for most commercial waxes are proprietary, most suppliers will state that hard waxes are some blend of waxes and plastics. This family of waxes has a hardness and consistency of plastic or softer wood. They can be cut or carved with knives, files and rotary or machine tools. To illustrate the usefulness of this type of wax, if one were to get a candle, mount it on a lathe and feed a tool into it, the wax would slough off like butter, stick to the tool and make a mess. Hard wax, on the other hand, will machine more like soft aluminium, giving fine edges and a fine finish if worked properly.
 Waxes come in a wide variety of shapes: blocks, sheets, rods and tubes, and in recent times there are even extruded shapes available. The rods are useful for lathe turning, among other things, and the tubes are useful for making rings in jewellery work. The tubes are available in various sizes, and also with a flat top, which is useful for signet rings.Carving is the act of using tools to shape something from a material by scraping away portions of that material. The technique can be applied to any material that is solid enough to hold a form even when pieces have been removed from it, and yet soft enough for portions to be scraped away with available tools. Carving, as a means for making sculpture, is distinct from methods using soft and malleable materials like clay, fruit, and melted glass, which may be shaped into the desired forms while soft and then harden into that form. Carving tends to require much more work than methods using malleable materials.[2]
 
-Kinds of carving include:
+# Kinds of carving include:
 
 Bone carving
 Chip carving
@@ -39,7 +39,7 @@ Thaeng yuak (Banana stalk carving)
 Wood carving
 Hobo nickel
 Tree carving
-1. What kind of Information Sources are to be searched for?
+# 1. What kind of Information Sources are to be searched for?
 YouTube Videos and Other Online Websites
 
 
@@ -52,7 +52,7 @@ Video Of Industrial Wax Carving Machine![VIDEO OF INDUSTRIAL MACHINE](https://i.
 
 This is a mould created by a carving machine into which wax can be poured and removed after forming. This can be done using some high RPM DC motors and sharp metal tips attached to the motors, along with an Arduino mega board to control all these operations. This is one of the methods by which a desired wax model can be obtained. However the was workpiece is not directly carved by a machine, first a mould is made by a carving machine and then hot wax is poured into the mould.
 
-2. What are the existing solutions to the problem?
+# 2. What are the existing solutions to the problem?
 ![what are the existing solutions to the problem](https://4.imimg.com/data4/UC/AD/MY-7455472/mini-metal-cnc-milling-machine-500x500.jpg)
 Mini CNC Machine
 
@@ -69,7 +69,7 @@ DIY Programmed Motor
 Using a motor, some gears and a frame made out of any feasible material like wood and an arduino board, a machine is constructed which carves wax vertically and slowly. This is comparatively less advanced than the CNC Machine but is significantly cheaper and not meant only for industrial purpose.
 ![wax carving in dia](https://i.ytimg.com/vi/DYyz6ryOPjY/hqdefault.jpg)
 
-PROTOTYPE_ X
+# PROTOTYPE_ X
 
 PROTOTYPE X
 An experiment gone right and one of the first mills ever made by NS CNC’s founder, this breakthrough marked the beginning of our journey towards the MIRA series. This 4-axis + mill embodied the precision and detail needed to make fine jewelry using a manually adjustable 5th axis. With this framework in hand, development on more complex machines could begin.
