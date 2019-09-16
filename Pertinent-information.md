@@ -87,6 +87,7 @@ Items with lettering or that have designs with fine detail. Because mills carve 
 Pieces on which you want to do hand-carving work, such as engraving, before casting.
 # The Materials You Use
 Materials vary by printer; each machine’s manufacturer has its own “secret-sauce recipe.” Many printers use photopolymer resin, but others use wax-based solutions that can be easier to cast. Consult with a printer’s manufacturer on what it offers and how you should use it to meet your needs.
+![]( https://i.pinimg.com/originals/66/c9/4c/66c94c7a09d2d3e9c20cffcd819bacd9.jpg)
 PROBLEM DEFINITION..
 
 
