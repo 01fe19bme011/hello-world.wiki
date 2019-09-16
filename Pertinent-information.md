@@ -85,6 +85,8 @@ An experiment gone right and one of the first mills ever made by NS CNC’s foun
 Pieces with simple patterns or designs that have no undercuts. Any designs for which the cutting tool can come straight down onto the surface (if it is flat) or perpendicular to a band surface (on a rotary cut) are ideal.
 Items with lettering or that have designs with fine detail. Because mills carve wax, which burns out with little expansion, they can create sharp, crisp letters that won’t be compromised during the casting process.
 Pieces on which you want to do hand-carving work, such as engraving, before casting.
+# The Materials You Use
+Materials vary by printer; each machine’s manufacturer has its own “secret-sauce recipe.” Many printers use photopolymer resin, but others use wax-based solutions that can be easier to cast. Consult with a printer’s manufacturer on what it offers and how you should use it to meet your needs.
 PROBLEM DEFINITION..
 
 
