@@ -77,6 +77,14 @@ An experiment gone right and one of the first mills ever made by NS CNC’s foun
  ![PROTOTYPE X](https://nscnc.com/wp-content/uploads/2017/02/11.jpg)
 
 ![CNC WILLING MACHINE](https://i.ytimg.com/vi/wkPZzObS9WI/hqdefault.jpg)
+
+# CNC MILLING MACHINE
+![CNC MILLING MACHINE](Milling machines use rotary cutting tools to carve a jewelry model from a block of wax, allowing jewelers to touch up or refine their models before casting. The number of axes in the machine can vary, with three- and four-axis machines the most common in the industry. Five-axis machines are available and can give the user more abilities and flexibility, but they’re more expensive, tend to be slower to mill, and require more work to keep the machine in alignment.)
+![](https://tpc.googlesyndication.com/simgad/12821874322652255431)
+# What You Might Want to Mill
+Pieces with simple patterns or designs that have no undercuts. Any designs for which the cutting tool can come straight down onto the surface (if it is flat) or perpendicular to a band surface (on a rotary cut) are ideal.
+Items with lettering or that have designs with fine detail. Because mills carve wax, which burns out with little expansion, they can create sharp, crisp letters that won’t be compromised during the casting process.
+Pieces on which you want to do hand-carving work, such as engraving, before casting.
 PROBLEM DEFINITION..
 
 
