@@ -25,10 +25,10 @@
 |Attractive|0|0|0|0|0|
 
 # Prioritized list of object
-1- safety
-2-user friendly
-3-Affordable
-4-Attractive
+1. safety
+2. user friendly
+3. Affordable
+4. Attractive
 
 # Problem Definition version 1.2
 For an upcoming event, design a good looking, user friendly and safe machine which can carve the letter D on a candle which is 12cm tall making use of light weight and affordable materials so that the cost does not exceed Rs 3000 and also falls within the size limit of 1.5 x 1.5 x 1.5 ft dimensions
